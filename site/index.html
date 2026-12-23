@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Muhib Un Nabi</title>
+<meta name="description" content="Muhib Un Nabi, full stack developer in Lahore. React, TypeScript and NestJS. Available for remote work.">
+<meta property="og:title" content="Muhib Un Nabi, full stack developer">
+<meta property="og:description" content="React, TypeScript and NestJS. Based in Lahore, available for remote work.">
+<meta property="og:url" content="https://muhibdev.com/">
+<link rel="canonical" href="https://muhibdev.com/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1 30 14 16 27 2 14z' fill='%23d8322f'/%3E%3Cpath d='M16 25l5 6H11z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#5cc4c6,#0d3b47);--sky2:light-dark(#a9e2dc,#1d6270);--bg:light-dark(#fff,#0b2028);--ink:light-dark(#12262d,#eaf6f5);--soft:light-dark(#46606a,#a9c3c8);--line:light-dark(#c9dcdd,#28454f);
+--far:light-dark(#86cfcb,#1a5461);--mid:light-dark(#d98a6a,#7a4034);--wall:light-dark(#b8452f,#6b271d);--shade:light-dark(#8f2f22,#4a1912);--trim:light-dark(#f3c9a8,#a8654f);--hole:light-dark(#5e1d17,#ffcf6b);--red:light-dark(#d8322f,#e8504a);--yel:#ffd23f;--blue:light-dark(#1f4fa8,#3f74d6);--str:light-dark(#12262d,#d5ecea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo Bhaijaan 2",Figtree,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,4.6vw,52px)}h2{font-size:clamp(32px,4vw,42px);margin-bottom:28px}h3{font-size:25px}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:4px}
+.w{width:min(1240px,100% - max(10vw,32px));margin-inline:auto}
+section{padding-block:clamp(48px,7vw,88px)}
+.hero{position:relative;padding:0;height:clamp(580px,52vw,860px);overflow:hidden;background:linear-gradient(var(--sky),var(--sky2))}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:12px}nav a{text-decoration:none;font-weight:600;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}
+.intro{padding-top:clamp(32px,6vw,96px);max-width:500px}.intro p{margin-top:16px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;background:#12262d;color:#fff}.b.y{background:var(--yel);color:#12262d}
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:36px;border-top:1px solid var(--line)}
+.job svg{width:100%;height:auto;display:block;border-radius:12px}.job p{margin-top:10px}
+ul{margin:16px 0 0;padding-left:20px}li{margin-top:8px}li::marker{color:var(--red)}.s{color:var(--soft);font-size:15px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}.two p{margin-top:10px}
+.brick{background:light-dark(#8f2f22,#4a1912);color:#fff}
+.t{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:8px 40px;align-items:center;padding-block:16px;border-top:1px solid #ffffff40}
+.t i{display:block;height:26px;border-radius:5px;background:#ffd23f}.t span{display:block;font-size:15px}
+.yr{border:0;padding:0 0 6px}.yr div:last-child{display:flex;font-size:14px}.yr b{font-weight:400;width:15.19%}.yr b:first-child{width:8.86%}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px);margin:0}dt{font:700 25px/1.1 "Baloo Bhaijaan 2",sans-serif}dd{margin:10px 0 0}
+.edu{margin-top:36px;padding-top:20px;border-top:1px solid var(--line)}
+footer{background:var(--yel);color:#12262d;padding-block:clamp(44px,6vw,76px)}footer h2{margin-bottom:12px}footer .btns a:not(.b){display:inline-flex;align-items:center;min-height:48px;padding:0 8px;font-weight:600}
+@media(max-width:900px){.hero{height:auto}.hero>svg{position:static;display:block;width:205%;height:auto;margin:8px 0 0 -105%}.intro{padding-top:28px;max-width:560px}.job,.two,dl{grid-template-columns:minmax(0,1fr)}.t{grid-template-columns:minmax(0,1fr)}.yr div:first-child{display:none}}
+@media(max-width:560px){.yr b:first-child{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="hero"><div class="w"><nav aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="intro"><h1>Muhib Un Nabi</h1><p>Full stack developer from Lahore. I build dashboards and ordering portals with React and TypeScript, and work on APIs with NestJS and MongoDB.</p><p>Available for remote work.</p>
+<div class="btns"><a class="b" href="#work">See my work</a><a class="b y" href="#contact">Contact me</a></div></div></div>
+<svg id="art" viewBox="0 0 1440 760" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Three kites named React, TypeScript and NestJS fly over the rooftops of Lahore, their strings tied to a laptop on a roof"></svg></header>
+<main>
+<section id="work"><div class="w"><h2>Client work</h2>
+<article class="job"><div><h3>Ordering portal for a product supplier</h3><p class="s">Freelance contract, July 2025 to present</p><p>Staff use it to manage customers, products and orders. Business customers use it to order. Built with React, React Query, and WordPress and WooCommerce APIs.</p>
+<ul><li>Rebuilt the product list with a new API, filters, search and pagination.</li><li>Reworked the orders page so search and filters stay in the page URL.</li><li>Added several delivery addresses per customer, with the chosen one sent with each order.</li><li>Fixed duplicate products that appeared when filtering.</li><li>Now building a four-step order process with a separate cart for each customer.</li></ul></div><svg id="p1" viewBox="0 0 560 380" role="img" aria-label="Drawing of a product list with search and filters"></svg></article>
+<article class="job"><div><h3>Healthcare web platform, UK client</h3><p class="s">Full-time contract, May 2022 to January 2025</p><p>Built with Next.js, React and TypeScript, as micro frontends (separate, reusable parts of the app) in an Nx monorepo.</p>
+<ul><li>Built dashboards for different types of user.</li><li>Built much of the online learning section: course pages, quizzes, certificates, live webinar pages and bookings.</li><li>Worked on login and user roles.</li><li>Worked on some APIs with NestJS and MongoDB.</li></ul></div><svg id="p2" viewBox="0 0 560 380" role="img" aria-label="Drawing of one app made from separate parts"></svg></article>
+<p class="s">Client names are private. The pictures are drawings, not client screens.</p></div></section>
+<section style="background:light-dark(#dff3f1,#12313b)"><div class="w"><h2>My own projects</h2><div class="two">
+<article><h3>StateSurge</h3><p>A small TypeScript library for state and page updates, published in 2023.</p><p><a href="https://www.npmjs.com/package/state-surge">See it on npm</a> or <a href="https://github.com/muhibdev/state-surge">read the code</a></p></article>
+<article><h3>WhatsApp-style chat app</h3><p>Real-time messaging, built in 2021 with React, Redux, Node.js, Express, MongoDB and Socket.IO.</p></article></div></div></section>
+<section id="experience" class="brick"><div class="w"><h2>Working as a developer since 2020</h2><div id="tl"></div></div></section>
+<section id="skills"><div class="w"><h2>Skills</h2><dl>
+<div><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Query, Material UI, SCSS, HTML, CSS</dd></div>
+<div><dt>Backend</dt><dd>NestJS, Node.js, Express, MongoDB, APIs</dd></div>
+<div><dt>Other</dt><dd>Nx monorepo, micro frontends, WordPress, WooCommerce APIs, Git</dd></div></dl>
+<p class="edu">Education: FSc Pre-Engineering (12 years of education), Aspire College, 2018 to 2020</p></div></section></main>
+<footer id="contact"><div class="w"><h2>Have a role or a project?</h2><p>I am in Lahore, Pakistan, and have worked remotely for a UK client. Send me a message on LinkedIn.</p>
+<div class="btns"><a class="b" href="https://www.linkedin.com/in/muhibdev/">Message me on LinkedIn</a><a href="https://github.com/muhibdev/">GitHub</a><a href="https://www.upwork.com/freelancers/~015aff3ddeb4abf679">Upwork</a><a href="https://www.fiverr.com/muhibdev">Fiverr</a></div></div></footer>
+<script>{
+const $=i=>document.getElementById(i),R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="var(--${f})"/>`;
+const arch=(x,y,w,h,f)=>`<path d="M${x} ${y+h}V${y+w*.55}Q${x} ${y+w*.2} ${x+w/2} ${y}Q${x+w} ${y+w*.2} ${x+w} ${y+w*.55}V${y+h}z" fill="var(--${f})"/>`;
+const kite=(x,y,s,a,c,d,t)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0-100 105 0 0 100-105 0z" fill="var(--${c})"/><path d="M0-100 105 0 0 100z" fill="#0002"/><path d="M0 92 30 134H-30z" fill="var(--${d})"/><path d="M0-100V100M-105 0Q0-70 105 0" fill="none" stroke="#0004" stroke-width="3"/><text y="26" text-anchor="middle" font-family="Baloo Bhaijaan 2,sans-serif" font-weight="700" font-size="${t.length>8?27:32}" fill="${c=='yel'?'#12262d':'#fff'}">${t}</text></g>`;
+const minar=x=>`<path d="M${x} 700V400h26V700z"/><path d="M${x-7} 398h40v12h-40zM${x+1} 398v-24h24v24zM${x-2} 374Q${x+13} 338 ${x+28} 374z"/>`;
+const dome=(x,y,r)=>`<path d="M${x-r} ${y}C${x-r*1.25} ${y-r*.8} ${x-r*.4} ${y-r*1.1} ${x} ${y-r*1.55}C${x+r*.4} ${y-r*1.1} ${x+r*1.25} ${y-r*.8} ${x+r} ${y}z"/>`;
+const house=(x,y,w,n,c='wall')=>{let o=R(x,y,w,780-y,c)+R(x+w*.72,y,w*.28,780-y,'shade')+R(x-6,y-12,w+12,16,'trim');const g=w/n;for(let j=0;j<2;j++)for(let i=0;i<n;i++)o+=arch(x+g*i+g*.28,y+34+j*100,g*.44,62,'hole');return o};
+$('art').innerHTML=`<g fill="var(--far)">${minar(560)}${minar(1010)}${dome(690,520,48)}${dome(800,505,66)}${dome(910,520,48)}<path d="M600 520H1000V760H600zM0 610H160V570H330V620H560V760H0zM1036 600H1200V560H1440V760H1036z"/></g>`
++house(-20,640,230,4,'mid')+house(420,650,250,4,'mid')+house(1190,570,270,4,'mid')+house(190,690,250,4)+house(650,660,260,4)+house(880,600,330,5)
++R(1240,520,80,42,'shade',6)+R(1250,560,8,14,'shade')+R(1302,560,8,14,'shade')
++`<g fill="none" stroke="var(--str)" stroke-width="2"><path d="M893 335Q940 480 1020 556"/><path d="M1121 268Q1090 430 1030 556"/><path d="M1298 385Q1200 520 1042 556"/></g>`
++`<path d="M985 582 996 530H1068L1079 582z" fill="#12262d"/><path d="M993 575 1002 537H1062L1071 575z" fill="#eaf6f5"/><path d="M1016 548l-9 8 9 8M1048 548l9 8-9 8M1037 545l-9 22" fill="none" stroke="#1f4fa8" stroke-width="4"/>`+R(974,581,116,8,'trim',3)
++kite(870,240,.95,-14,'red','yel','React')+kite(1135,165,1.02,8,'yel','red','TypeScript')+kite(1325,300,.85,18,'blue','yel','NestJS');
+let a=R(0,0,560,380,'sky')+R(40,36,480,344,'bg',10)+R(64,60,250,34,'sky2',17)+`<circle cx="84" cy="77" r="7" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M89 82l6 6" stroke="var(--ink)" stroke-width="3"/>`+R(328,60,78,34,'yel',17)+R(416,60,78,34,'sky2',17);
+[['red',150,1],['blue',190,0],['yel',120,1],['wall',170,0]].forEach(([c,w,k],i)=>{const y=116+i*64;a+=R(64,y,44,44,c,8)+R(124,y+8,w,10,'ink',5)+R(124,y+27,w*.6,8,'line',4)+R(352,y+15,44,12,'line',6)+(k?R(424,y+6,70,30,'red',6)+`<path d="M452 ${y+21}h14M459 ${y+14}v14" stroke="#fff" stroke-width="3"/>`:R(424,y+6,70,30,'line',6))});$('p1').innerHTML=a;
+const part=(x,y,w,h,c,t,f='#fff')=>R(x+7,y+8,w,h,'shade',8)+R(x,y,w,h,c,8)+`<text x="${x+16}" y="${y+32}" font-family="Figtree,sans-serif" font-weight="600" font-size="19" fill="${f}">${t}</text>`;
+$('p2').innerHTML=R(0,0,560,380,'trim')+part(36,34,226,140,'red','Dashboards')+[30,52,40,70,58].map((h,i)=>`<rect x="${56+i*38}" y="${156-h}" width="24" height="${h}" rx="3" fill="#fff"/>`).join('')+part(288,34,236,140,'blue','Courses')+`<circle cx="406" cy="118" r="34" fill="#fff"/><path d="M396 100l28 18-28 18z" fill="#1f4fa8"/>`+part(36,204,146,140,'yel','Login','#12262d')+`<rect x="82" y="272" width="54" height="44" rx="6" fill="#12262d"/><path d="M92 272v-10a17 17 0 0 1 34 0v10" fill="none" stroke="#12262d" stroke-width="7"/>`+part(208,204,316,140,'wall','Bookings')+[...Array(14)].map((_,i)=>`<rect x="${226+i%7*41}" y="${254+(i>6)*42}" width="30" height="30" rx="4" fill="${i==9?'#ffd23f':'#fff'}"/>`).join('');
+const T=[['Freelance web developer','January 2025 to present, remote',55,79],['Web developer, UK client','May 2022 to January 2025, full-time contract, remote',23,55],['Freelance web developer','November 2020 to May 2022, client websites through Fiverr. 52 orders completed on Fiverr, rated 5.0 from 32 reviews',5,23],['Frontend developer, Ataki Solutions','June 2020 to September 2021, full-time in Lahore: WordPress, JavaScript and React',0,16]];
+$('tl').innerHTML=`<div class="t yr" aria-hidden="true"><div></div><div>${[2020,2021,2022,2023,2024,2025,2026].map(y=>`<b>${y}</b>`).join('')}</div></div>`+T.map(([h,d,s,e])=>`<div class="t"><div><h3>${h}</h3><span>${d}</span></div><div><i style="margin-left:${s/.79}%;width:${(e-s)/.79}%"></i></div></div>`).join('');
+}</script></body></html>
